@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <files-path name="saved_tracks" path="saved_tracks/" />
+    <cache-path name="shared_tracks" path="party_cache/" />
+</paths>

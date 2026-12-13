@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">TrailSync</string>
+    <string name="tagline">Offline Hotspot Music Parties</string>
+    <string name="tab_party">Party</string>
+    <string name="tab_queue">Queue</string>
+    <string name="tab_crew">Crew</string>
+    <string name="tab_saved">Saved</string>
+    <string name="host_party">Host a Party</string>
+    <string name="join_party">Join Nearby Party</string>
+    <string name="connect_hotspot_host">Connect to Hotspot Host</string>
+    <string name="direct_ip_connect">Connect by IP</string>
+    <string name="add_track">Add Track</string>
+    <string name="vote_skip">Vote Skip</string>
+    <string name="voted_skip">Voted Skip</string>
+    <string name="save_offline">Save Track</string>
+    <string name="saved_offline">Saved</string>
+    <string name="turn_dj_mode">Turn-by-Turn DJ</string>
+    <string name="open_queue_mode">Open Queue</string>
+    <string name="leave_party">Leave Party</string>
+    <string name="end_party">End Party</string>
+    <string name="hotspot_guide_title">Zero-Data Hotspot Setup</string>
+    <string name="notification_channel_name">TrailSync Playback</string>
+    <string name="notification_channel_desc">Keeps synchronized group music playing while your phone is locked.</string>
+</resources>

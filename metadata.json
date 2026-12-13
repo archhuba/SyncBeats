@@ -1,0 +1,6 @@
+{
+  "name": "TrailSync",
+  "description": "Offline Wi-Fi and hotspot music party app with real-time headphone audio sync, turn-based DJ queue, vote-to-skip, and local P2P track downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
